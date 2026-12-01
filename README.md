@@ -1,56 +1,26 @@
-<!--
-  Les visuels de assets/ sont générés par `node scripts/static.mjs`.
-  Les cartes de la branche output sont régénérées chaque jour par .github/workflows/profil.yml.
-  Textes, projets et stack : scripts/config.mjs
--->
+## 👋 Salut, moi c'est skyreks
 
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="skyreks, développeur et étudiant à 42">
-</p>
+Étudiant à **[42](https://42.fr)**, j'apprends le développement en C et en Python, et je fais aussi du web.
 
-<p align="center">
-  Salut, moi c'est <b>skyreks</b> 👋 Développeur et étudiant à <a href="https://42.fr"><b>42</b></a>.<br>
-  Je fais du web en <b>HTML</b>, <b>CSS</b> et <b>JavaScript</b>, et du <b>C</b> et du <b>Python</b>.
-</p>
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/main/assets/stack-dark.svg">
-    <img src="https://raw.githubusercontent.com/skyreks00/skyreks00/main/assets/stack-light.svg" width="100%" alt="Stack : HTML, CSS, JavaScript, C, Python, Git, Bash">
-  </picture>
-</p>
+### 🛠️ Compétences
 
-<h3 align="center">Cursus 42</h3>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/libftm.png" width="110" alt="libft">
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/ft_printfe.png" width="110" alt="ft_printf">
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/push_swape.png" width="110" alt="push_swap">
-</p>
+### 🎓 Cursus 42
 
-<p align="center">
-  <a href="https://github.com/skyreks00/permis-online-free"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/output/project-permis-online-free-dark.svg"><img src="https://raw.githubusercontent.com/skyreks00/skyreks00/output/project-permis-online-free-light.svg" width="49%" alt="Permis Online Free"></picture></a>
-  <a href="https://github.com/skyreks00/mini-moulinette"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/output/project-mini-moulinette-dark.svg"><img src="https://raw.githubusercontent.com/skyreks00/skyreks00/output/project-mini-moulinette-light.svg" width="49%" alt="mini-moulinette"></picture></a>
-</p>
+<img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/libftm.png" width="100" alt="libft"> <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/ft_printfe.png" width="100" alt="ft_printf"> <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/push_swape.png" width="100" alt="push_swap">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/output/activity-dark.svg">
-    <img src="https://raw.githubusercontent.com/skyreks00/skyreks00/output/activity-light.svg" width="49%" alt="Activité GitHub">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/output/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/skyreks00/skyreks00/output/languages-light.svg" width="49%" alt="Langages les plus utilisés">
-  </picture>
-</p>
+### 📂 Projets
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skyreks00/skyreks00/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/skyreks00/skyreks00/output/snake-light.svg" width="100%" alt="Serpent qui parcourt le graphe des contributions">
-  </picture>
-</p>
+- **[permis-online-free](https://github.com/skyreks00/permis-online-free)** : site gratuit pour réviser le permis théorique belge ([permisfree.be](https://www.permisfree.be))
+- **[mini-moulinette](https://github.com/skyreks00/mini-moulinette)** : testeur pour les exercices de la piscine 42
 
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Merci de ta visite">
-</p>
+### 📊 Contributions
+
+<img src="https://streak-stats.demolab.com?user=skyreks00&theme=github-dark-blue&hide_border=true" alt="Contributions GitHub">
