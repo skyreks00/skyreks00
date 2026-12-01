@@ -5,18 +5,17 @@ export const login = 'skyreks00';
 export const banner = {
   name: 'skyreks',
   phrases: [
-    'développeur web full-stack',
-    'React · Node.js · Socket.io · WebRTC',
-    'en ce moment : permisfree.be',
+    'développeur · étudiant à 42',
+    'HTML · CSS · JavaScript',
+    'C · Python',
   ],
 };
 
 // Clés de scripts/icons.json, regroupées par catégorie.
 export const stack = [
-  { label: 'Front-end', icons: ['javascript', 'react', 'vite', 'tailwindcss', 'html5', 'css3', 'threedotjs'] },
-  { label: 'Back-end', icons: ['nodedotjs', 'express', 'socketdotio', 'webrtc'] },
-  { label: 'Données', icons: ['mysql', 'mongodb', 'prisma', 'supabase', 'firebase'] },
-  { label: 'Outils', icons: ['git', 'githubactions'] },
+  { label: 'Web', icons: ['html5', 'css3', 'javascript'] },
+  { label: 'Langages', icons: ['c', 'python'] },
+  { label: 'Outils', icons: ['git', 'gnubash'] },
 ];
 
 export const iconLabels = { html5: 'HTML', css3: 'CSS' };
@@ -27,16 +26,16 @@ export const projects = [
     repo: 'permis-online-free',
     title: 'Permis Online Free',
     description: 'Plateforme gratuite pour réviser le permis théorique belge : leçons, quiz par thème et examen blanc.',
-    tags: ['React', 'Vite', 'Firebase', 'PWA'],
+    tags: ['HTML', 'CSS', 'JavaScript'],
     // GitHub classe ce dépôt en HTML à cause des leçons ; le code de l'application est en JavaScript.
     language: 'JavaScript',
     link: { label: 'permisfree.be', url: 'https://www.permisfree.be' },
   },
   {
-    repo: 'ch4to.org',
-    title: 'Ch4to',
-    description: 'Messagerie en temps réel avec groupes, partage de fichiers et appels vidéo en pair à pair. Projet de fin d’études.',
-    tags: ['Node.js', 'Socket.io', 'WebRTC', 'MySQL', 'MongoDB'],
+    repo: 'mini-moulinette',
+    title: 'mini-moulinette',
+    description: 'Testeur pour les exercices de la piscine 42 qui simule la moulinette.',
+    tags: ['42', 'Shell', 'C'],
   },
 ];
 
